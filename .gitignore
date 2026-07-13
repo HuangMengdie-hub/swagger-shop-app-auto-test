@@ -1,0 +1,17 @@
+# PyCharm配置目录
+.idea/
+# Python编译缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# pytest运行缓存
+.pytest_cache/
+# 临时文件、测试报告
+temp/
+report/
+# 虚拟环境（后续如果建venv）
+venv/
+env/
+# Windows系统缩略图缓存
+Thumbs.db
